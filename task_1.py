@@ -1,7 +1,3 @@
-
-from typing import Optional
-
-
 class Node:
     def __init__(self, data=None):
         self.data = data
@@ -73,7 +69,7 @@ class LinkedList:
         prev.next = cur.next
         cur = None
 
-    def search_element(self, data: int) -> Optional[Node]:
+    def search_element(self, data: int) -> Node | None:
         cur = self.head
         while cur:
             if cur.data == data:

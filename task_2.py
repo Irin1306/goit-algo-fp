@@ -2,8 +2,7 @@ import turtle
 
 # Налаштування екрану
 screen = turtle.Screen()
-screen.bgcolor("white")
-# screen.exitonclick()  
+screen.bgcolor("white") 
  
 t = turtle.Turtle()
 t.speed(0)   
